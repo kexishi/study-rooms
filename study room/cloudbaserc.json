@@ -1,0 +1,18 @@
+{
+  "version": "2.0",
+  "envId": "your-env-id",
+  "framework": {
+    "name": "study-room-backend",
+    "plugins": {
+      "java": {
+        "use": "@cloudbase/framework-plugin-container",
+        "inputs": {
+          "serviceName": "study-room-api",
+          "servicePath": "/",
+          "localPath": ".",
+          " Dockerfile": "Dockerfile"
+        }
+      }
+    }
+  }
+}
